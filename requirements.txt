@@ -1,0 +1,6 @@
+pywebview
+psutil
+watchdog
+pystray
+pillow
+ollama

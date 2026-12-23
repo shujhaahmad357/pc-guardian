@@ -1,0 +1,18 @@
+# Personal data created by the app. Never commit these.
+config.json
+guardian.db
+guardian.db-*
+logs/
+reports/
+quarantine/
+trusted.json
+startup_disabled.json
+tidy_undo.json
+
+# Build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+*.exe
